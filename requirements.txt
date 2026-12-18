@@ -1,0 +1,12 @@
+pandas>=2.0
+numpy>=1.26
+Faker>=24.0
+SQLAlchemy>=2.0
+mysql-connector-python>=8.3
+python-dotenv>=1.0
+streamlit>=1.37
+plotly>=5.20
+scikit-learn>=1.4
+xgboost>=2.0
+statsmodels>=0.14
+joblib>=1.3
